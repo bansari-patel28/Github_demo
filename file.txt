@@ -4,3 +4,4 @@ this is third line of this demo
 this is fourth line in B1 BRANCH. 
 this is fifth line or final line in B1 BRANCH.
 THIS IS FIRST LINE FOR EXPLORE MERGE CONFLICT.
+NEW LINE ADDED BY A1 SOFTWARE DEVLOPER IN MASTER.
